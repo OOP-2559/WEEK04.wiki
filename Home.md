@@ -13,9 +13,13 @@
 ```
 
 ##Overloading
+การทำ overloading ในระดับคลาสเดียวกัน
 
 ##Overloading ผ่าน Inheritance
+การทำ overloading ในระดับคลาสที่มีการสืบทอด
 
 ##Virtual-Overriding
+การทำ overloading ในระดับคลาสที่มีการสืบทอด และคลาสแม่รู้ (และอนุญาต) ให้ทำ overloading
 
 ##keyword "new"
+การทำ overloading ในระดับคลาสที่มีการสืบทอด โดยคลาสลูกจะ override โดยไม่สนใจคลาสแม่
